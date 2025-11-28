@@ -1,0 +1,6 @@
+django-extensions==3.2.3
+drf-yasg==1.21.5
+django-debug-toolbar==4.2.0
+ipdb==0.13.13
+rest_framework_simplejwt
+django-filter>=23.0

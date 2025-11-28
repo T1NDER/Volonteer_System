@@ -1,0 +1,661 @@
+/* Statistics Page Styles */
+.statistics-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Общие стили */
+.statistics-page * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.statistics-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styles */
+.statistics-page header {
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.statistics-page .header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.statistics-page .header-left {
+  display: flex;
+  align-items: center;
+}
+
+.statistics-page .header-right {
+  display: flex;
+  align-items: center;
+}
+
+.statistics-page .logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.statistics-page .logo-icon {
+  width: 48px;
+  height: 48px;
+  background-color: #4CAF50;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statistics-page .logo-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: white;
+}
+
+.statistics-page .logo-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.statistics-page .logo-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4CAF50;
+  white-space: nowrap;
+}
+
+.statistics-page .logo-subtitle {
+  font-size: 12px;
+  color: #666;
+  white-space: nowrap;
+}
+
+.statistics-page .user-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* === СТИЛИ ШАПКИ КАК НА СКРИНШОТЕ === */
+/* Кнопка "Вход / регистрация" и "Волонтерам" */
+.statistics-page .auth-links {
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.statistics-page .auth-links:hover {
+  color: #4CAF50;
+  background-color: #f5f5f5;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Кнопка "Организациям" */
+.statistics-page .btn-org {
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  white-space: nowrap;
+  box-shadow: 0 2px 4px rgba(76, 175, 80, 0.2);
+}
+
+.statistics-page .btn-org:hover {
+  background-color: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+/* Кнопка "ENG" */
+.statistics-page .lang-btn {
+  background-color: #e0e0e0;
+  color: #333;
+  border-radius: 50%;
+  padding: 5px 10px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.statistics-page .lang-btn:hover {
+  background-color: #d0d0d0;
+  transform: scale(1.05);
+}
+
+/* Page Title */
+.statistics-page .page-title {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  color: #2E7D32;
+  text-align: center;
+}
+
+.statistics-page .page-subtitle {
+  font-size: 22px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.statistics-page .hero-section {
+  background: linear-gradient(135deg, #8BC34A 0%, #4CAF50 100%);
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 60px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(76, 175, 80, 0.3);
+}
+
+.statistics-page .hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, rgba(139, 195, 74, 0.9) 0%, rgba(76, 175, 80, 0.8) 100%);
+}
+
+.statistics-page .hero-content {
+  text-align: center;
+  color: white;
+  z-index: 1;
+  padding: 20px;
+  max-width: 800px;
+}
+
+.statistics-page .hero-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.statistics-page .hero-subtitle {
+  font-size: 24px;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+/* Main Stats Section */
+.statistics-page .main-stats-section {
+  background: white;
+  padding: 80px 20px;
+  margin-bottom: 60px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.statistics-page .section-title {
+  font-size: 42px;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.statistics-page .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.statistics-page .stat-card {
+  padding: 40px 30px;
+  background: linear-gradient(145deg, #f8f9f7 0%, #ffffff 100%);
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid #e8f5e9;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.statistics-page .stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #4CAF50, #8BC34A);
+}
+
+.statistics-page .stat-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(76, 175, 80, 0.15);
+}
+
+.statistics-page .stat-card.large {
+  grid-column: span 2;
+}
+
+.statistics-page .stat-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.statistics-page .stat-number {
+  font-size: 48px;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 10px;
+}
+
+.statistics-page .stat-label {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.statistics-page .stat-trend {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 5px 15px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.statistics-page .stat-trend.positive {
+  background: #e8f5e9;
+  color: #2E7D32;
+}
+
+/* Detailed Statistics Section */
+.statistics-page .detailed-stats-section {
+  background: linear-gradient(135deg, #f8f9f7 0%, #e8f5e9 100%);
+  padding: 80px 20px;
+  margin-bottom: 60px;
+  border-radius: 15px;
+}
+
+.statistics-page .section-title {
+  font-size: 42px;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.statistics-page .tab-content {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.statistics-page .chart-placeholder {
+  height: 400px;
+  background: linear-gradient(145deg, #f8f9f7 0%, #ffffff 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+  border: 2px dashed #e0e0e0;
+  color: #666;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.statistics-page .stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.statistics-page .stats-table th {
+  background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 100%);
+  text-align: left;
+  padding: 15px;
+  font-weight: 600;
+  color: white;
+  border-bottom: 2px solid #ddd;
+}
+
+.statistics-page .stats-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+.statistics-page .stats-table tr:nth-child(even) {
+  background-color: #f8f9f7;
+}
+
+.statistics-page .stats-table tr:hover {
+  background-color: #e8f5e9;
+}
+
+.statistics-page .positive {
+  color: #2E7D32;
+  font-weight: 600;
+}
+
+/* CTA Section */
+.statistics-page .cta-section {
+  background: white;
+  padding: 80px 20px;
+  margin-bottom: 60px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.statistics-page .cta-title {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #2E7D32;
+}
+
+.statistics-page .cta-subtitle {
+  font-size: 22px;
+  color: #666;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.statistics-page .cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.statistics-page .cta-btn {
+  padding: 18px 35px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  min-width: 200px;
+  white-space: nowrap;
+}
+
+.statistics-page .cta-btn-primary {
+  background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
+}
+
+.statistics-page .cta-btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(76, 175, 80, 0.4);
+}
+
+.statistics-page .cta-btn-secondary {
+  background: transparent;
+  color: #4CAF50;
+  border: 2px solid #4CAF50;
+}
+
+.statistics-page .cta-btn-secondary:hover {
+  background: #4CAF50;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
+}
+
+/* Footer */
+.statistics-page footer {
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.statistics-page .footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.statistics-page .footer-logo {
+  width: 70px;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.statistics-page .footer-logo svg {
+  width: 35px;
+  height: 35px;
+  fill: white;
+}
+
+.statistics-page .footer-text {
+  margin-bottom: 35px;
+  font-size: 17px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.statistics-page .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.statistics-page .footer-link {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.statistics-page .footer-link:hover {
+  color: #8BC34A;
+}
+
+.statistics-page .footer-copyright {
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+  .statistics-page .page-title {
+    font-size: 32px;
+  }
+  
+  .statistics-page .page-subtitle {
+    font-size: 18px;
+  }
+  
+  .statistics-page .hero-title {
+    font-size: 36px;
+  }
+  
+  .statistics-page .hero-subtitle {
+    font-size: 20px;
+  }
+  
+  .statistics-page .section-title {
+    font-size: 32px;
+  }
+  
+  .statistics-page .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .statistics-page .stat-card.large {
+    grid-column: span 1;
+  }
+  
+  .statistics-page .regional-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .statistics-page .regional-stats {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .statistics-page .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .statistics-page .cta-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .statistics-page .header-container {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .statistics-page .user-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .statistics-page .logo-text {
+    align-items: center;
+  }
+}
+
+/* === ФИКС ДЛЯ СЕКЦИИ ДЕТАЛЬНОЙ СТАТИСТИКИ === */
+.statistics-page .detailed-stats-section {
+  background: linear-gradient(135deg, #f8f9f7 0%, #e8f5e9 100%);
+  padding: 80px 20px;
+  margin-bottom: 60px;
+  border-radius: 15px;
+}
+
+.statistics-page .detailed-stats-section .section-title {
+  font-size: 42px;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.statistics-page .detailed-stats-section .tab-content {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+  /* Убедимся, что контент отображается */
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  min-height: 200px;
+}
+
+.statistics-page .detailed-stats-section .chart-placeholder {
+  height: 400px;
+  background: linear-gradient(145deg, #f8f9f7 0%, #ffffff 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+  border: 2px dashed #e0e0e0;
+  color: #666;
+  font-weight: 500;
+  font-size: 18px;
+  /* Убедимся, что блок виден */
+  display: flex;
+  opacity: 1;
+  visibility: visible;
+}
+
+.statistics-page .detailed-stats-section .stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  /* Убедимся, что таблица видна */
+  display: table;
+  opacity: 1;
+  visibility: visible;
+}
+
+.statistics-page .detailed-stats-section .stats-table th {
+  background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 100%);
+  text-align: left;
+  padding: 15px;
+  font-weight: 600;
+  color: white;
+  border-bottom: 2px solid #ddd;
+}
+
+.statistics-page .detailed-stats-section .stats-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+.statistics-page .detailed-stats-section .stats-table tr:nth-child(even) {
+  background-color: #f8f9f7;
+}
+
+.statistics-page .detailed-stats-section .stats-table tr:hover {
+  background-color: #e8f5e9;
+}
+
+.statistics-page .detailed-stats-section .positive {
+  color: #2E7D32;
+  font-weight: 600;
+}

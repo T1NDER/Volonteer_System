@@ -1,0 +1,724 @@
+/* Partners Page Styles */
+.partners-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Общие стили */
+.partners-page * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.partners-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styles */
+.partners-page header {
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.partners-page .header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.partners-page .header-left {
+  display: flex;
+  align-items: center;
+}
+
+.partners-page .header-right {
+  display: flex;
+  align-items: center;
+}
+
+.partners-page .logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.partners-page .logo-icon {
+  width: 48px;
+  height: 48px;
+  background-color: #4CAF50;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partners-page .logo-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: white;
+}
+
+.partners-page .logo-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.partners-page .logo-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4CAF50;
+  white-space: nowrap;
+}
+
+.partners-page .logo-subtitle {
+  font-size: 12px;
+  color: #666;
+  white-space: nowrap;
+}
+
+.partners-page .user-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* === ШАПКА — СТИЛИ КНОПОК ПО СКРИНШОТУ === */
+
+/* Кнопка "Вход / регистрация" и "Волонтерам" */
+.partners-page .auth-links {
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.partners-page .auth-links:hover {
+  color: #4CAF50;
+  background-color: #f5f5f5;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Кнопка "Организациям" */
+.partners-page .btn-org {
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  box-shadow: 0 2px 4px rgba(76, 175, 80, 0.2);
+}
+
+.partners-page .btn-org:hover {
+  background-color: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+/* Кнопка "ENG" */
+.partners-page .lang-btn {
+  background-color: #e0e0e0;
+  color: #333;
+  border-radius: 50%;
+  padding: 5px 10px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.partners-page .lang-btn:hover {
+  background-color: #d0d0d0;
+  transform: scale(1.05);
+}
+
+/* Page Title */
+.partners-page .page-title {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  color: #2E7D32;
+  text-align: center;
+}
+
+.partners-page .page-subtitle {
+  font-size: 22px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.partners-page .hero-section {
+  background: linear-gradient(135deg, #8BC34A 0%, #4CAF50 100%);
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 60px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(76, 175, 80, 0.3);
+}
+
+.partners-page .hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, rgba(139, 195, 74, 0.9) 0%, rgba(76, 175, 80, 0.8) 100%);
+}
+
+.partners-page .hero-content {
+  text-align: center;
+  color: white;
+  z-index: 1;
+  padding: 20px;
+  max-width: 800px;
+}
+
+.partners-page .hero-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.partners-page .hero-subtitle {
+  font-size: 24px;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+/* Partners Section */
+.partners-page .partners-section {
+  background: white;
+  padding: 80px 20px;
+  margin-bottom: 60px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.partners-page .section-title {
+  font-size: 42px;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.partners-page .section-subtitle {
+  font-size: 22px;
+  color: #666;
+  margin-bottom: 60px;
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.partners-page .partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+}
+
+.partners-page .partner-card {
+  padding: 40px 30px;
+  background: linear-gradient(145deg, #f8f9f7 0%, #ffffff 100%);
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #e8f5e9;
+  position: relative;
+  overflow: hidden;
+}
+
+.partners-page .partner-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #4CAF50, #8BC34A);
+}
+
+.partners-page .partner-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(76, 175, 80, 0.15);
+}
+
+.partners-page .partner-logo {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
+}
+
+.partners-page .partner-name {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #2E7D32;
+}
+
+.partners-page .partner-description {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.partners-page .partner-stats {
+  display: flex;
+  justify-content: center;
+}
+
+.partners-page .partner-stat {
+  text-align: center;
+  padding: 15px 25px;
+  background: #e8f5e9;
+  border-radius: 10px;
+  border: 1px solid #c8e6c9;
+}
+
+.partners-page .stat-number {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4CAF50;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.partners-page .stat-label {
+  font-size: 14px;
+  color: #666;
+}
+
+/* CTA Section */
+.partners-page .cta-section {
+  background: white;
+  padding: 80px 20px;
+  margin-bottom: 60px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.partners-page .cta-title {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #2E7D32;
+}
+
+.partners-page .cta-subtitle {
+  font-size: 22px;
+  color: #666;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.partners-page .cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.partners-page .cta-btn {
+  padding: 18px 35px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  min-width: 200px;
+  white-space: nowrap;
+}
+
+.partners-page .cta-btn-primary {
+  background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
+}
+
+.partners-page .cta-btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(76, 175, 80, 0.4);
+}
+
+.partners-page .cta-btn-secondary {
+  background: transparent;
+  color: #4CAF50;
+  border: 2px solid #4CAF50;
+}
+
+.partners-page .cta-btn-secondary:hover {
+  background: #4CAF50;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  width: 500px;
+  max-width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  transition: color 0.3s;
+}
+
+.modal-close:hover {
+  color: #4CAF50;
+}
+
+.modal-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.modal-subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.application-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.submit-button {
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 10px;
+}
+
+.submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
+}
+
+/* Footer */
+.partners-page footer {
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.partners-page .footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.partners-page .footer-logo {
+  width: 70px;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.partners-page .footer-logo svg {
+  width: 35px;
+  height: 35px;
+  fill: white;
+}
+
+.partners-page .footer-text {
+  margin-bottom: 35px;
+  font-size: 17px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.partners-page .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.partners-page .footer-link {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.partners-page .footer-link:hover {
+  color: #8BC34A;
+}
+
+.partners-page .footer-copyright {
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+  .partners-page .page-title {
+    font-size: 32px;
+  }
+  
+  .partners-page .page-subtitle {
+    font-size: 18px;
+  }
+  
+  .partners-page .hero-title {
+    font-size: 36px;
+  }
+  
+  .partners-page .hero-subtitle {
+    font-size: 20px;
+  }
+  
+  .partners-page .section-title {
+    font-size: 32px;
+  }
+  
+  .partners-page .section-subtitle {
+    font-size: 18px;
+  }
+  
+  .partners-page .partners-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .partners-page .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .partners-page .cta-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .partners-page .header-container {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .partners-page .user-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .partners-page .logo-text {
+    align-items: center;
+  }
+  
+  /* Modal Responsive */
+  .modal-content {
+    padding: 30px 20px;
+    width: 90%;
+  }
+  
+  .modal-title {
+    font-size: 28px;
+  }
+  
+  .modal-subtitle {
+    font-size: 16px;
+  }
+}
+
+/* === ОБНОВЛЁННЫЙ ФУТЕР — КАК НА КАРТИНКЕ 1 === */
+.partners-page footer {
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.partners-page .footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.partners-page .footer-logo {
+  width: 70px;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.partners-page .footer-logo svg {
+  width: 35px;
+  height: 35px;
+  fill: white;
+}
+
+.partners-page .footer-text {
+  margin-bottom: 35px;
+  font-size: 17px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.partners-page .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+/* Кнопки в футере как текстовые ссылки */
+.partners-page .footer-link {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  /* Убираем стили кнопок */
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  font-family: inherit !important;
+}
+
+.partners-page .footer-link:hover {
+  color: #8BC34A;
+  text-decoration: underline;
+}
+
+.partners-page .footer-link:focus {
+  outline: none;
+}
+
+.partners-page .footer-copyright {
+  color: #aaa;
+  font-size: 14px;
+}
